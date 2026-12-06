@@ -1,6 +1,7 @@
 # Yardımcı Göz
 
 **Accessible Document Assistant**
+Personal project · Accessibility
 
 An accessibility-focused web app that helps elderly and visually impaired users understand complex documents. The user
 photographs a document, gets a plain-language Turkish summary, then listens to it or asks questions by voice.
